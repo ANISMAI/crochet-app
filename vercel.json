@@ -1,0 +1,5 @@
+{
+  "functions": {
+    "api/pattern.js": { "maxDuration": 300 }
+  }
+}
